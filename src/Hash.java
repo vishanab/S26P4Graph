@@ -4,8 +4,8 @@
  * Hash function: sfold
  * Collision Resolution: Quadratic probing
  *
- * @author <Your name(s) here
- * @version <Put something here>
+ * @author Vishana Baskaran and Sital Paudel
+ * @version Spring 2026
  */
 
 
